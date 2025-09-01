@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+
+# IDE/OS
+.idea/
+.vscode/
+.DS_Store
+
+# Testing
+.pytest_cache/
+*.db
